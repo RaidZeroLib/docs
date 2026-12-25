@@ -1,0 +1,11 @@
+[workspace]
+name = "docs"
+channels = ["https://prefix.dev/conda-forge"]
+platforms = ["linux-64", "win-64", "osx-arm64"]
+
+[dependencies]
+rumdl = "0.4.*"
+
+[tasks]
+format = { cmd = "rumdl fmt .", description = "Format the Markdown files" }
+lint = { cmd = "rumdl check .", description = "Fail on bad formatting, broken relative links and other problems" }
